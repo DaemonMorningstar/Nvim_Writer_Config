@@ -53,3 +53,4 @@ require("lazy").setup({
 })
 
 vim.cmd("colorscheme catppuccin-mocha")
+vim.fn.serverstart("/tmp/nvim.pipe")
